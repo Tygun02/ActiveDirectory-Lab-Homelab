@@ -16,7 +16,7 @@ This project demonstrates my ability to plan, deploy, and document a fully funct
 ---
 
 ## 📄 Portfolio Downloads
-- 📘 [View Full Portfolio with Screenshots (PDF)](ActiveDirectoryHomelab-Portfolio.pdf)  
+- 📘 [View Full Portfolio with Screenshots (PDF)](ActiveDirectory-Homelab-Portfolio.pdf)  
 - ⚡ [Download 1-Page Executive Summary (PDF)](ActiveDirectoryHomelab-Summary.pdf)
 
 ---
@@ -27,7 +27,7 @@ The following images highlight **key steps** of my Active Directory Homelab setu
 
 | VM Settings | Static IP | AD Installation |
 |-------------|-----------|-----------------|
-| ![](./img/vm-settings.png)<br>_VMware VM settings summary_ | ![](./img/static-ip.png)<br>_Static IP configuration_ | ![](./img/ad-install.png)<br>_Active Directory DS installation_ |
+| ![](./img/vm-settings-summary.png)<br>_VMware VM settings summary_ | ![](./img/static-ip.png)<br>_Static IP configuration_ | ![](./img/ad-installation.png)<br>_Active Directory DS installation_ |
 
 | ADUC Console | OU Structure | PowerShell OUs |
 |--------------|--------------|----------------|
