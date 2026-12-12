@@ -46,16 +46,7 @@ The following images highlight **key steps** of my Active Directory Homelab setu
 - Organizational Unit (OU) & user/group management  
 - PowerShell automation for bulk tasks  
 - Group Policy Objects (GPOs) for security baselines  
-- Backup, reporting, and documentation best practices 
+- Backup, reporting, and documentation best practices
 
-👤 **Author:** Kingsley Otoo  
-🔗 [LinkedIn Profile](https://www.linkedin.com/in/kingsley-otoo-6aabb0273)  
-
-
-# Active Directory Homelab (Windows Server)
-
-👤 **Author:** Kingsley Otoo  
-🔗 [LinkedIn](https://www.linkedin.com/in/kingsley-otoo-6aabb0273) | [GitHub Repository](https://github.com/Tygun02/ActiveDirectory-Lab-Homelab)
-
----
-
+**Kingsley Otoo · Zandvoort, Netherlands**  
+[LinkedIn](https://www.linkedin.com/in/kingsley-otoo-6aabb0273) · [GitHub repository](https://github.com/Tygun02/ActiveDirectory-Lab-Homelab)
