@@ -124,6 +124,18 @@ This lab reflects common real-world tasks performed by IT Support and Junior Sys
 - Administrative task scripting
 - Robocopy-based backup scripting
 
+### Check one user's group membership
+
+In the [Remote Desktop sign-in ticket](https://github.com/Tygun02/windows-it-support-lab/blob/main/docs/tickets/T002-RDP-Access-Denied-Group-Policy/README.md), I checked whether the test account belonged to the group named in the deny policy. [Get-LabUserGroup.ps1](scripts/Get-LabUserGroup.ps1) provides a read-only way to repeat the membership check.
+
+From the repository root, run this on a Windows machine with the Active Directory PowerShell module installed, an account that can read the directory, and access to the lab domain controller and a global catalogue.
+
+```powershell
+.\scripts\Get-LabUserGroup.ps1 -Identity 'rdp.test' -Server 'DC01.lab.local'
+```
+
+The command lists group names, categories and scopes. Look for `RDP_Users`, which appears in the [original account membership screenshot](https://github.com/Tygun02/windows-it-support-lab/blob/main/docs/tickets/T002-RDP-Access-Denied-Group-Policy/2026-02-20-RDP-group-membership.png). To confirm that the policy change restored access, sign in to the workstation over Remote Desktop with the test account.
+
 ---
 
 ## Validation & Testing
